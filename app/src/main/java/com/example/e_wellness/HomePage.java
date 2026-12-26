@@ -61,6 +61,8 @@ public class HomePage extends AppCompatActivity implements View.OnClickListener 
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_home_page);
+        findViewById(R.id.cardView2).setOnClickListener(view ->
+                startActivity(new Intent(this, PredictAsthma.class)));
 
         circular_pro = findViewById(R.id.progress_bar);
         status = findViewById(R.id.text_view_progress);

@@ -14,7 +14,7 @@ public class StressMngt extends AppCompatActivity {
     Button btnPredict;
     TextView display_stress_level;
 
-    int diabetes = 0, chd = 0, asthma = 0;
+    int diabetes = 0, chd = 0;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -36,7 +36,6 @@ public class StressMngt extends AppCompatActivity {
 
         diabetes = Integer.parseInt(sp.getString("diabetes", "0"));
         chd = Integer.parseInt(sp.getString("chd", "0"));
-        asthma = Integer.parseInt(sp.getString("asthma", "0"));
 
         btnPredict.setOnClickListener(v -> {
 
@@ -67,7 +66,6 @@ public class StressMngt extends AppCompatActivity {
 
             // Add disease risk
             if (diabetes == 1) Score += 5;
-            if (asthma == 1) Score += 5;
             if (chd == 1) Score += 5;
 
             // Result

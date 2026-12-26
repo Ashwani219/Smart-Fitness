@@ -328,7 +328,6 @@
                 android:elevation="18dp"
                 app:cardCornerRadius="20dp"
                 app:cardElevation="25dp"
-                android:onClick="btnAsthma"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintHorizontal_bias="0.0"
@@ -359,7 +358,7 @@
                             android:layout_marginLeft="10dp"
                             android:layout_marginTop="25dp"
                             android:fontFamily="@font/playbold"
-                            android:text="PREDICT ASTHMA"
+                            android:text="@string/respiratory_demo_card"
                             android:textColor="#FFF"
                             android:textSize="15dp"/>
 

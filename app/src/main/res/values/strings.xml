@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">Smart-Fitness</string>
+    <string name="respiratory_demo_card">BREATHING DEMO</string>
+    <string name="respiratory_demo_title">Sample respiratory readings</string>
+    <string name="respiratory_demo_disclaimer">These readings are fictional and shown only to demonstrate the screen. The app does not use them to assess health or diagnose or rule out asthma.</string>
+    <string name="respiratory_demo_readings" formatted="false">Example oxygen saturation: 98%\nExample heart rate: 72 bpm\nExample respiratory rate: 16 breaths/min</string>
 </resources>
